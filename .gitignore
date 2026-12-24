@@ -1,0 +1,8 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Project workspace exports and sensitive artifacts (see project/.gitignore)
+# Token caches are stored outside the repository in ~/.fusionaim/
